@@ -42,7 +42,7 @@ parts:
     source: https://github.com/pdfarranger/pdfarranger.git
     parse-info:
       - usr/share/metainfo/com.github.jeromerobert.pdfarranger.metainfo.xml
-    source-tag: '1.12.1'
+    source-tag: '1.14.0'
     source-depth: 1
     python-packages:
       - distutils-extra-python
@@ -104,10 +104,10 @@ parts:
       craftctl default
       echo $SNAPCRAFT_PROJECT_VERSION
     prime:
-      - usr/lib/$CRAFT_ARCH_TRIPLET/girepository-1.0/Poppler-0.18.typelib
-      - usr/lib/$CRAFT_ARCH_TRIPLET/libpoppler.so.134
-      - usr/lib/$CRAFT_ARCH_TRIPLET/libpoppler.so.134.0.0
-      - usr/lib/$CRAFT_ARCH_TRIPLET/libpoppler-glib.so.8
-      - usr/lib/$CRAFT_ARCH_TRIPLET/libpoppler-glib.so.8.26.0
-      - usr/lib/$CRAFT_ARCH_TRIPLET/libqpdf.so.29
-      - usr/lib/$CRAFT_ARCH_TRIPLET/libqpdf.so.29.9.0
+      - usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/girepository-1.0/Poppler-0.18.typelib
+      - usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/libpoppler.so.134
+      - usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/libpoppler.so.134.0.0
+      - usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/libpoppler-glib.so.8
+      - usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/libpoppler-glib.so.8.26.0
+      - usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/libqpdf.so.29
+      - usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/libqpdf.so.29.9.0
